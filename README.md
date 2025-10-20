@@ -23,6 +23,7 @@ LibreSplit requires the following dependencies on your system to compile:
 - `x11`
 - `libjansson`
 - `luajit`
+- `xxd`
 
 ## Installation
 
